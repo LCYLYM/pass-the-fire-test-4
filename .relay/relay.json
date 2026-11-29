@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "hub": "LCYLYM/pass-the-fire",
+ "seed": "weekend-spark-test",
+ "base": "R-002",
+ "kind": "remix",
+ "title": "改成周末分享海报",
+ "by": "阿哲",
+ "wish_by": "生鱼安乐",
+ "fills": "想要一张分享海报",
+ "form": "海报",
+ "license": "CC BY 4.0",
+ "source": {
+  "branch": "main"
+ },
+ "issue": {
+  "host": "github",
+  "repo": "LCYLYM/pass-the-fire",
+  "number": 2
+ },
+ "base_commit": "89ec09d68927ff96639d2dc1157deeb7ef78ae65",
+ "id": null
+}

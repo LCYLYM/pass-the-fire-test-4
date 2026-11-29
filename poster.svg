@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+<rect width="720" height="960" fill="#fff4dd"/><circle cx="610" cy="120" r="150" fill="#ffd38a" opacity=".55"/><circle cx="90" cy="820" r="180" fill="#f8b7a0" opacity=".38"/>
+<text x="70" y="120" font-family="sans-serif" font-size="28" fill="#9c4d2f">周末不知道做什么？</text>
+<text x="70" y="200" font-family="sans-serif" font-size="64" font-weight="700" fill="#26323f">抽一张灵感卡</text>
+<rect x="70" y="270" width="580" height="330" rx="34" fill="#fffdf8" stroke="#e99634" stroke-width="4" stroke-dasharray="16 12"/>
+<text x="360" y="405" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#26323f">晴天去河边骑车</text>
+<text x="360" y="480" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#526474">雨天就在家做柠檬茶</text>
+<text x="360" y="535" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#8a6b45">不用想太多，先抽一张</text>
+<text x="70" y="690" font-family="sans-serif" font-size="30" font-weight="700" fill="#26323f">怎么玩</text>
+<text x="70" y="745" font-family="sans-serif" font-size="25" fill="#526474">1. 打开周末灵感清单</text>
+<text x="70" y="790" font-family="sans-serif" font-size="25" fill="#526474">2. 点“抽一个周末”</text>
+<text x="70" y="835" font-family="sans-serif" font-size="25" fill="#526474">3. 把你抽到的发出来</text>
+<text x="70" y="905" font-family="sans-serif" font-size="20" fill="#9c4d2f">pass-the-fire test · CC BY 4.0</text>
+</svg>
